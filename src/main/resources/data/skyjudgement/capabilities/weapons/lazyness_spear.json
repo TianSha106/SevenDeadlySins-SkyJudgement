@@ -1,0 +1,14 @@
+{
+  "attributes": {
+    "two_hand": {
+      "impact": 0.9,
+      "max_strikes": 2
+    }
+  },
+  "collider": {
+    "number": 1,
+    "size": [0.8, 0.8, 4.0],
+    "center": [0.0, 1.0, -4.0]
+  },
+  "type": "wom:agony"
+}

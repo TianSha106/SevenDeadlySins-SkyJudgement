@@ -1,0 +1,15 @@
+{
+  "attributes": {
+    "common": {
+      "impact": 1.6,
+      "max_strikes": 4,
+      "armor_negation": 10.0
+    }
+  },
+  "collider": {
+    "number": 1,
+    "size": [0.8, 0.8, 3.0],
+    "center": [0.0, 1.0, -3.0]
+  },
+  "type": "skyjudgement:arrogant_sickle"
+}

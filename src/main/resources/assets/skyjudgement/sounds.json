@@ -1,0 +1,66 @@
+{
+  "judgement_cast": {
+    "subtitle": "subtitle.skyjudgement.judgement_cast",
+    "sounds": [
+      "skyjudgement:cast"
+    ]
+  },
+  "judgement_hit": {
+    "subtitle": "subtitle.skyjudgement.judgement_hit",
+    "sounds": [
+      "skyjudgement:hit"
+    ]
+  },
+  "sword_sweep": {
+    "subtitle": "subtitle.skyjudgement.sword_sweep",
+    "sounds": [
+      "skyjudgement:sweep1",
+      "skyjudgement:sweep2"
+    ]
+  },
+  "sword_weak": {
+    "subtitle": "subtitle.skyjudgement.sword_weak",
+    "sounds": [
+      "skyjudgement:weak"
+    ]
+  },
+  "sword_knock": {
+    "subtitle": "subtitle.skyjudgement.sword_knock",
+    "sounds": [
+      "skyjudgement:knock1",
+      "skyjudgement:knock2"
+    ]
+  },
+  "sickle_swing": {
+    "subtitle": "subtitle.skyjudgement.sickle_swing",
+    "sounds": [
+      "skyjudgement:sweep1",
+      "skyjudgement:sweep2"
+    ]
+  },
+  "sickle_knock": {
+    "subtitle": "subtitle.skyjudgement.sickle_knock",
+    "sounds": [
+      "skyjudgement:knock1",
+      "skyjudgement:knock2"
+    ]
+  },
+  "sickle_strong": {
+    "subtitle": "subtitle.skyjudgement.sickle_strong",
+    "sounds": [
+      "skyjudgement:stronghit"
+    ]
+  },
+  "sickle_slam": {
+    "subtitle": "subtitle.skyjudgement.sickle_slam",
+    "sounds": [
+      "skyjudgement:crit"
+    ]
+  },
+  "sickle_weak": {
+    "subtitle": "subtitle.skyjudgement.sickle_weak",
+    "sounds": [
+      "skyjudgement:weak"
+    ]
+  }
+}
